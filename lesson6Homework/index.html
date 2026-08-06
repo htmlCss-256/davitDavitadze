@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lesson 6 Homework - Simple modern HTML and CSS webpage.">
+  <title>Lesson 6 Homework | Modern HTML & CSS</title>
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <!-- Ambient background glow elements -->
+  <div class="bg-orb bg-orb-1"></div>
+  <div class="bg-orb bg-orb-2"></div>
+
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <nav>
+        <a href="#" class="logo" id="logo-link">Lesson 6 Workspace</a>
+        <ul class="nav-links">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#topics">Topics</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="overview">
+        <span class="badge">Lesson 6 Project</span>
+        <h1>Mastering Clean <br><span class="gradient-text">HTML5 & CSS3 Layouts</span></h1>
+        <p>A simple, modern, and high-performance webpage template demonstrating semantic structure, custom styling, and responsive CSS grid design.</p>
+        
+        <div class="cta-group">
+          <a href="#topics" class="btn btn-primary" id="btn-start">Explore Topics</a>
+          <a href="#contact" class="btn btn-secondary" id="btn-info">View Details</a>
+        </div>
+      </section>
+
+      <!-- Topics / Features Section -->
+      <section class="features" id="topics">
+        <article class="card" id="card-semantics">
+          <div class="card-icon">🏷️</div>
+          <h2>Semantic HTML</h2>
+          <p>Utilizing clean, standard structural elements like header, nav, main, article, section, and footer for optimal accessibility.</p>
+        </article>
+
+        <article class="card" id="card-css-variables">
+          <div class="card-icon">🎨</div>
+          <h2>CSS Custom Tokens</h2>
+          <p>Leveraging native CSS variables for dynamic color palettes, border radiuses, dark mode themes, and smooth transitions.</p>
+        </article>
+
+        <article class="card" id="card-flex-grid">
+          <div class="card-icon">📐</div>
+          <h2>Flexbox & Grid</h2>
+          <p>Combining CSS Grid auto-fit features with flexible containers to ensure pixel-perfect responsiveness across screens.</p>
+        </article>
+
+        <article class="card" id="card-performance">
+          <div class="card-icon">🚀</div>
+          <h2>Pure & Fast</h2>
+          <p>Built with zero JS dependencies, optimizing font preloading with Google Fonts imports directly in the CSS stylesheet.</p>
+        </article>
+
+        <article class="card" id="card-advanced">
+          <div class="card-icon">💡</div>
+          <h2>Advanced Techniques</h2>
+          <p>Exploring modern layout patterns, keyframe CSS animations, and clean modular structures for seamless web design.</p>
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Lesson 6 Homework. Simple Plain HTML & CSS Webpage.</p>
+    </footer>
+  </div>
+</body>
+</html>
